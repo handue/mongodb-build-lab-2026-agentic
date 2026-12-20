@@ -1,0 +1,43 @@
+"On Whose Word" is the load sheet for a winter road over frozen lakes. Every truck stands on an ice reading, and every reading is somebody's word. Pull a driller's name out from under the ice, and every lake, truck and village on it sinks.
+
+Build it on the Data analyst template for me, the road foreman. Today is the road's last day. Twelve fuel tankers wait for four villages. The next fuel is a barge in 100 days. At six I sign my advice: how many trucks go where and how heavy. It moves no truck: our ice engineer, out on the ice, says yes or no to each. Trust a wrong reading and a truck can go through the ice. Close every lake in doubt and a village is cold on day 35.
+
+WHAT WE USE NOW
+Blue ice carries trucks. White ice does so only if our pumps made it, on ice "free from snow"; white from natural overflow "should not be relied upon". That is Canada's Northwest Territories guide (pp. 3-4). Its routine limit in kg is 4 x cm x cm of good ice at the thinnest spot (p. 24).
+https://www.inf.gov.nt.ca/sites/inf/files/resources/0016-001_norex_ice_road_constr._web.pdf
+In 2025, after low water cancelled barges, one winter road there carried 231 government fuel-truck trips.
+https://www.gov.nt.ca/en/newsroom/minister-mckay-highlights-successful-2025-winter-fuel-resupply
+Our log book keeps readings and crew names (p. 21), not what rests on them.
+
+THE SHEET AT FIVE
+Four lakes, one village behind each. The sheet counts blue ice only, at the thinnest hole: Long 104 cm, Otter, Narrows and Heron 100 each. A tanker weighs 16 t empty, 40 t full; full needs 100 cm. Each village burns 1 t a day; the tanks hold 80, 35, 35 and 55 t. So I am about to sign three full trucks each; on paper everyone makes the barge.
+
+THE FIRST MINUTE: PULL A NAME
+Draw the road from the side. Trucks stand on lakes, lakes on four posts, one per driller. Each lake rests on whoever cut its thinnest hole. I drag a post out. Atlas follows the links from that name to hole, lake, trucks and village, and all sink. Pull Ray: three lakes, nine trucks, three villages. Mia: one lake. Tove or Sam: nothing moves.
+I can't check everyone in an hour, so my first pull walks all four names and ranks them by what each holds. Ray holds most, so run 1 looks at him first, against the other three. He may be right.
+
+RUN 1: DID RAY'S BLUE CHANGE, OR EVERYONE'S?
+One press asks the template's analyst. Over 1,400 rows it compares blue and white ice by driller, week one against week two, and tests the change in blue.
+It should find that Mia, Sam and Tove each gained 20 cm of white and no blue; Ray, 20 cm of blue and no white. Figures are marked "Atlas query", with id and rows, or "calculation", as returned.
+His post now shows when: a time-series chart of his thinnest hole beside Mia's. On day 8 her white jumps 20 cm; on his line, the blue does. I never saw blue grow 20 cm in a night. His tape fits hers. His word looks wrong, not his tape. My guess: white booked as blue.
+So I go back to day 7: 80 cm, or 25.6 t a truck, not 40. "Hold" strikes out my plan and cuts his three lakes and nine trucks to that in a new draft. Mia's blue never moved, so Long keeps its 40 t.
+
+WHO ELSE WILL VOUCH?
+My draft counts Ray's new ice only if two other people, one in person and one in the crew notes, say it was poured on bare ice. Until then it stays at 80 cm.
+Take Heron. Lena runs the pumps. Her open sheet asks: "Did you make this white, on bare ice?" Yes, she says. Atlas finds day-8 notes within 500 m of Ray's hole, and ranks them by meaning: "water put on before the snow was cleared". One says: "Couldn't find the surface for the drift. Ran the hose anyway." I pin it against her yes. Heron stays at 80 cm; its trucks carry 9.6 t of fuel, not 24.
+Otter and Narrows each have her yes and a note: "Scraped to bare ice, then pumped." The draft lifts them to 100 cm, on a new post marked Lena, for the engineer to verify.
+
+RUN 2: SHARE THE TRUCKS
+One press attaches the four limits and tanks. The run shares out the trucks so the first tank to run dry lasts longest. It should find 1, 3, 3 and 5: first tank dry on day 103, after the barge. Three each leaves Heron cold on day 83; never counting white, a village on day 74.
+
+SIGN
+Open from the start: limit per lake, trucks per village, reason, initials. Sign stays locked until run 1 is back and the lakes it doubts are held. The app recounts run 2's split: 12 trucks, no lake over its limit. The sheet is one versioned Atlas record: 4 limits, 12 trucks and Lena's 3 answers. Before I sign I reopen it and recheck her answers; the limits follow them. Signing adds a version, rereads it and flags any mismatch for review. Each signed truck waits for the engineer's yes, noted by hand.
+Trucks on Lena's post go last. At seven, all six still in the yard, she corrects herself: Narrows drifted over again before the hose ran. I enter it: Atlas walks from her name to her trucks. A yes taken back puts her other in doubt, so a new draft drops both lakes to 80 cm and all six trucks to 25.6 t, shown as STOP in each role view until I sign it and note the engineer's yes. It stops no truck: I call the yard.
+
+ANY MORNING
+I type in the new holes. Sam's 95 cm at Long moves that lake to his post and its trucks from 40 t to 36.1. I pull his post, rerun, then sign.
+
+THE LOG
+Synthetic Atlas dataset "Winter road drill log", grouped by driller: 14 days from 2026-03-01, 100 rows a day, 4 drillers x 25 holes. Fields: driller, lake, hole, blue_cm, white_cm. Holes 1-7 are on Long, 8-13 Otter, 14-19 Narrows, 20-25 Heron. Thinnest blue on day 1: Ray 80 on Otter, Narrows and Heron; Mia 104 on Long; all others 108. Each next hole on a lake reads 2 cm more. From day 8, add 20 cm: blue for Ray, white for the rest.
+Also seed links, ice by day and dated, mapped crew notes.
+Sample road, invented readings and notes. Roles are a view switch; names are as typed. Each sheet prints: "Not a permit to drive."

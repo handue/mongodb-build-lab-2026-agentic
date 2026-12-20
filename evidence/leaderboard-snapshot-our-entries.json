@@ -1,0 +1,24 @@
+{
+  "source": "https://www.mongodb-build-lab.com/api/showcase-examples?view=leaderboard (public leaderboard JSON)",
+  "snapshot_taken": "2026-12-19 20:58 PST (after the contest closed on 2026-12-18 16:00 PST)",
+  "note": "Only the Agentic track and our own entry are kept here. Rank is computed among prize-eligible entries with a score. \"entries_with_same_score_incl_this\" counts the entry itself.",
+  "tracks": {
+    "agents": {
+      "track": "Agentic apps",
+      "entries_with_score": 2260,
+      "prize_eligible_entries": 2255,
+      "top10_cutoff_score": 95.0,
+      "highest_score": 96.0,
+      "our_entries": [
+        {
+          "app": "On Whose Word",
+          "score": 96.0,
+          "prize_eligible": true,
+          "entries_with_higher_score": 0,
+          "entries_with_same_score_incl_this": 1,
+          "public_app_url": "https://apps.mongodb-build-lab.com/ae/apps/2eabded3-0987-4c96-97b1-f3496d69599b/on-whose-word/"
+        }
+      ]
+    }
+  }
+}
